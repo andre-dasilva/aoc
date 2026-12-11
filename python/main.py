@@ -24,7 +24,7 @@ def main():
             most_common[id] = 0
 
     # For part 1 its -v[1] => most common, and for part 2 v[1] => least common
-    sorted_common = sorted(most_common.items(), key=lambda v: v[1])
+    sorted_common = sorted(most_common.items(), key=lambda v: -v[1])
     top_3 = sorted_common[:3]
 
     result = 1
